@@ -18,12 +18,11 @@ library(remotes)
 install_github("CWFC-CCFB/GHMBSpatialCorr") ### install GHMBSpatialCorr directly from GitHub
 ~~~
 
-The first will install the J4R package. The second makes it possible to use the <code>install_github</code> function. The third one installs the package directly from the GitHub repository.
+The first will install the J4R package. The second makes it possible to use the <code>install_github</code> function. The third one installs the GHMBSpatialCorr package directly from the GitHub repository.
 
 # Version history
 
 Date | Version released | Features and fixed bugs | Comments
 ---------- | ---------- | ---------- | ---------- | ------ 
-
 2022-06-23 | 0.0.1 | | First stable version 
 
