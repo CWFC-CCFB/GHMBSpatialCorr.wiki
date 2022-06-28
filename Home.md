@@ -2,11 +2,11 @@
 
 ## Introduction
 
-The GHMBSpatialCorr package provides functions to calculate the correlations between residual errors in the context of generalized hierarchical model-based inference. All the functionalities are implemented in the Java library SpatialCorrCalc, which is the backend of this R package. There is a dependence on the J4R package in order to execute Java native code from the SpatialCorrCalc library.
+The GHMBSpatialCorr package provides functions to calculate the correlations between residual errors in the context of generalized hierarchical model-based inference. All the functionalities are implemented in the Java library SpatialCorrCalc, which is the back-end of this R package. There is a dependence on the J4R package in order to execute Java native code from the SpatialCorrCalc library.
 
 ## Requirements
 
-To properly work, the J4R package requires that Java 8 (or later) is installed on your computer. Please see the [J4R](https://github.com/CWFC-CCFB/J4R/wiki) webpage for more information. 
+To properly work, the GHMBSpatialCorr package requires that Java 8 (or later) is installed on your computer. Please see the [J4R](https://github.com/CWFC-CCFB/J4R/wiki) webpage for more information. 
 
 ## How to install the GHMBSpatialCorr package
 
