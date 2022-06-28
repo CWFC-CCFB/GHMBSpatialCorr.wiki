@@ -23,6 +23,6 @@ The first will install the J4R package. The second makes it possible to use the 
 # Version history
 
 Date | Version released | Features and fixed bugs | Comments
----------- | ---------- | ---------- | ---------- | ------ 
+---------- | ---------- | ---------- | ---------- 
 2022-06-23 | 0.0.1 | | First stable version 
 
