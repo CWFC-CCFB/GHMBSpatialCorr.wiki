@@ -8,7 +8,14 @@ In the current version, the package only handles exponential spatial correlation
 
 ![f1]
 
+where [f2] is the correlation, [f3] is the Euclidean distance between population units [f4] and [f5], and [f6] is a parameter to be estimated.
+
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\rho=e^{-d_{ii'}/\theta}
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\rho
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=d_{ii'}
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=i
+[f5]: http://chart.apis.google.com/chart?cht=tx&chl=i'
+[f6]: http://chart.apis.google.com/chart?cht=tx&chl=\theta
 
 ## Requirements
 
