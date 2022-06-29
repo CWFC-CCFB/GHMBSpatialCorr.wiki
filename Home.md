@@ -6,7 +6,7 @@ The GHMBSpatialCorr package provides functions to calculate the correlations bet
 
 In the current version, the package only handles exponential spatial correlation structures:
 
-$\rho$
+$a \ne 0$
 
 
 ## Requirements
