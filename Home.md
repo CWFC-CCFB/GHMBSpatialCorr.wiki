@@ -63,5 +63,5 @@ shutdownClient()### shutdown the Java server
 
 Date | Version released | Features and fixed bugs | Comments
 ---------- | ---------- | ---------- | ---------- 
-2022-06-23 | 0.0.1 | | First stable version 
+2022-06-28 | 0.0.1 | | First stable version 
 
