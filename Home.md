@@ -7,7 +7,9 @@ The GHMBSpatialCorr package provides functions to calculate the correlations bet
 In the current version, the package only handles exponential spatial correlation structures:
 
 $a \ne 0$
+![f1]
 
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
 
 ## Requirements
 
