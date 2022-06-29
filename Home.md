@@ -33,7 +33,7 @@ install_github("CWFC-CCFB/GHMBSpatialCorr") ### install GHMBSpatialCorr directly
 
 The first will install the J4R package. The second makes it possible to use the <code>install_github</code> function. The third one installs the GHMBSpatialCorr package directly from the GitHub repository.
 
-# How it works
+## How it works
 
 Here is an example of code:
 
