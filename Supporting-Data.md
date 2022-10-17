@@ -1,5 +1,3 @@
-# Supporting Information 
-
 The data used in the paper describing the methodology of this package:
 
 Fortin, M., O. van Lier, and J.-F. Côté. 2022. Combining forest growth models and remotely sensed data through a hierarchical model-based inferential framework. Canadian Journal of Forest Research (in press). 
