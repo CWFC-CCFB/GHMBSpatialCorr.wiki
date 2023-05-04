@@ -64,4 +64,5 @@ shutdownClient()### shutdown the Java server
 Date | Version released | Features and fixed bugs | Comments
 ---------- | ---------- | ---------- | ---------- 
 2022-06-28 | 0.0.1 | | First stable version 
+2023-05-03 | 1.0.0 | | Implementation of continuous integration. The package now meets the CRAN standards.
 
